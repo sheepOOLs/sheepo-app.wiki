@@ -15,7 +15,8 @@ Get tenant and client id.
 ### Step 3:
 Download and extract the extension zip file for testing beta version.
 
-[Download](https://github.com/sheepOOLs/sheepo-app/blob/main/sheepO-v09-beta.zip)
+[Download](https://github.com/sheepOOLs/sheepo-app/blob/main/SheepO-v09-beta.zip)
+
 
 ### Step 4:
 In Chrome browser, open Manage Extension
