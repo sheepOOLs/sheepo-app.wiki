@@ -7,9 +7,11 @@ That's why we built SheepO User Watcher. The name is a fun acronym for **S**ecur
 
 This app is for anyone who wants a simple, no-fuss way to:
 
-	• View all the users and groups in your M365 tenant instantly.
-	• Choose exactly what information you want to see.
-	• Export the list to a spreadsheet for easy review.
+* View all the users and groups in your M365 tenant instantly.
+* View audit logs
+
+* Choose exactly what information you want to see.
+* Export the list to a spreadsheet for easy review.
 
 It's a simple tool for a vital task. We're here to help you get the information you need, fast.
 
