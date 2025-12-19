@@ -4,9 +4,13 @@
 [Register app in Office 365](https://learn.microsoft.com/en-us/entra/identity-platform/quickstart-register-app)
 
 ### Step 2:
-Setup redirect URL
+Setup redirect URL, go to Manage -> Manifest, under 'web' add URL to redirectUris array.
 * https://replace-with-your-extension-id.chromiumapp.org/page.html
 * chrome-extension://replace-with-your-extension-id/page.html
+
+Check "Access Token" and "ID Token" under Manage -> Authentication -> Settings.
+
+Save.
 
 Get tenant and client id.
 
