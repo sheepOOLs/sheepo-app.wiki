@@ -19,7 +19,7 @@ Get tenant and client id.
 ### Step 3:
 Download and extract the extension zip file for testing beta version.
 
-[Download](https://github.com/sheepOOLs/sheepo-app/releases/tag/v0.9.0.0-beta)
+[Download](https://github.com/sheepOOLs/sheepo-app/releases/tag/v0.9.0.1)
 
 
 ### Step 4:
